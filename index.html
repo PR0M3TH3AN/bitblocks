@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BitBlocks — composable infrastructure for an internet you own</title>
-<meta name="description" content="A stack of composable Nostr and Bitcoin building blocks: identity, policy, feeds, payments, and agent capabilities — for apps that can't lock anyone in.">
+<meta name="description" content="A stack of composable Nostr and Bitcoin building blocks: identity, policy, feeds and payments, shown in two applications: Tessera for agents and BitPortal, a spatial web of worlds, for people. For apps that can't lock anyone in.">
 <link rel="stylesheet" href="./assets/bitblocks.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='9' height='9' fill='%236c4df6'/%3E%3Crect x='13' y='2' width='9' height='9' fill='%23e0a12b'/%3E%3Crect x='2' y='13' width='9' height='9' fill='%2323b3c6'/%3E%3Crect x='13' y='13' width='9' height='9' fill='%23f7931a'/%3E%3C/svg%3E">
 </head>
@@ -23,6 +23,7 @@
       <a href="#compose">how they compose</a>
       <a href="#build">build</a>
       <a class="cta" href="https://tessera.bitblocks.network">Tessera →</a>
+      <a class="cta" href="https://portal.bitblocks.network">BitPortal →</a>
       <button id="theme" type="button" aria-label="Toggle theme">◑</button>
     </nav>
   </div>
@@ -41,13 +42,14 @@
         <a class="btn ghost" href="#compose">How they fit together</a>
       </div>
     </div>
-    <div class="assembly" aria-label="The BitBlocks stack: four primitives and Tessera">
+    <div class="assembly" aria-label="The BitBlocks stack: four primitives, Tessera and BitPortal">
       <div class="stack">
         <a class="block-bar" style="--bc:var(--c-login)" href="https://login.bitblocks.network"><span class="swatch"></span><span class="bn">BitLogin</span><span class="bq">who are you</span></a>
         <a class="block-bar" style="--bc:var(--c-gate)" href="https://gate.bitblocks.network"><span class="swatch"></span><span class="bn">BitGate</span><span class="bq">what may you do</span></a>
         <a class="block-bar" style="--bc:var(--c-feed)" href="https://feed.bitblocks.network"><span class="swatch"></span><span class="bn">BitFeed</span><span class="bq">what do you see</span></a>
         <a class="block-bar" style="--bc:var(--c-unlock)" href="https://bitunlock.network"><span class="swatch"></span><span class="bn">BitUnlock</span><span class="bq">how you're paid</span></a>
         <a class="block-bar" style="--bc:var(--c-tessera)" href="https://tessera.bitblocks.network"><span class="swatch"></span><span class="bn">Tessera</span><span class="bq">what you can do</span></a>
+        <a class="block-bar" style="--bc:var(--c-portal)" href="https://portal.bitblocks.network"><span class="swatch"></span><span class="bn">BitPortal</span><span class="bq">where can you go</span></a>
       </div>
     </div>
   </div>
@@ -79,9 +81,10 @@
   <div class="frame">
     <div class="section-head">
       <p class="coord" style="width:100%">§ 02 — the blocks</p>
-      <h2 class="display">Four primitives.<br>One proof.</h2>
+      <h2 class="display">Four primitives.<br>Two proofs.</h2>
       <p>Four small, independent primitives — identity, policy, feeds, payments. Use one, or snap them
-        together. Then Tessera proves they compose: a real application built from the four.</p>
+        together. Then two unlike applications show they compose: Tessera, what the blocks do for agents,
+        and BitPortal, what they do for people.</p>
     </div>
     <div class="block-list">
       <a class="block-row" style="--bc:var(--c-login)" href="https://login.bitblocks.network">
@@ -124,10 +127,12 @@
       </a>
       <a class="block-row" style="--bc:var(--c-portal)" href="https://portal.bitblocks.network">
         <div class="id"><span class="sq"></span><div><div class="nm">BitPortal <span class="chip">experimental</span></div><div class="q">where can you go</div></div></div>
-        <p class="desc">A <b>lobby for the open spatial web</b> — a room of doors to VR worlds that anyone
-          can host, each showing where it really leads before you go through. It is in development:
-          it signs in with BitLogin and ranks with BitFeed today, and the other two blocks are not
-          wired in yet. Expect it to change.</p>
+        <p class="desc">The <b>open spatial web</b>, walked through doors. Every world is a website anyone
+          can host, and every door a link: an airlock shows where it really leads, and who signed it,
+          before you step through. Go as a guest, keep the same self in every world, carry your things
+          from one to the next, search for worlds in Cyberspace — at a desk, on a phone, or
+          in a VR headset. It signs in with BitLogin and finds worlds with BitFeed; BitGate's lists and
+          BitUnlock's receipts are partly wired in so far. In development: expect it to change.</p>
         <span class="go">portal.bitblocks.network →</span>
       </a>
     </div>
@@ -138,7 +143,7 @@
   <div class="frame">
     <div class="section-head">
       <p class="coord" style="width:100%">§ 03 — how they compose</p>
-      <h2 class="display">Four primitives.<br>One proof they compose.</h2>
+      <h2 class="display">Four primitives.<br>Two proofs they compose.</h2>
       <p>Read it bottom to top: an open substrate, four primitives built on it, and applications
         assembled from those primitives. The client is the disposable part.</p>
     </div>
@@ -146,9 +151,9 @@
       <div class="tier">
         <span class="tk">built with the stack</span>
         <div class="tier-row n3">
-          <a class="cell" style="--bc:var(--c-tessera)" href="https://tessera.bitblocks.network"><span class="sq"></span><b>Tessera</b><span>agent capabilities — the worked example</span></a>
+          <a class="cell" style="--bc:var(--c-tessera)" href="https://tessera.bitblocks.network"><span class="sq"></span><b>Tessera</b><span>agent capabilities — for agents</span></a>
           <div class="cell ghost"><span class="sq"></span><b>your app</b><span>assembled from the same four</span></div>
-          <a class="cell" style="--bc:var(--c-portal)" href="https://portal.bitblocks.network"><span class="sq"></span><b>BitPortal</b><span>doors to VR worlds — experimental, in development</span></a>
+          <a class="cell" style="--bc:var(--c-portal)" href="https://portal.bitblocks.network"><span class="sq"></span><b>BitPortal</b><span>a spatial web of worlds — for people, experimental</span></a>
         </div>
       </div>
       <div class="tier-join">composed from ↓</div>
@@ -175,6 +180,11 @@
       plugins through BitUnlock — a real application assembled entirely from the four. Nothing about it
       is special-cased; it's just a client over public events. Prove the architecture and a second,
       unlike app should assemble from the same four the same way.</p>
+    <p class="note"><b>BitPortal is that second app.</b> Worlds made by anyone, on their own sites, joined
+      by doors: one BitLogin identity in all of them, Cyberspace's search and feeds ranked by BitFeed
+      recipes, BitGate's lists deciding who sees what, and BitUnlock's receipts for what is sold — the
+      last two only partly wired in so far. The worlds speak an open protocol (NSWP), so BitPortal is one client
+      among any that may come.</p>
   </div>
 </section>
 
@@ -202,7 +212,8 @@
       <h2 class="display">Assemble your own.</h2>
       <p>Every block is open and composable, with a dependency-free core and a static build. Start with
         the capability network — install its skill and let an agent search, publish, and install over
-        Nostr — or embed a single block in a site you already have.</p>
+        Nostr. Build a world for BitPortal, or port a game you already have, with the kit's plugin. Or
+        embed a single block in a site you already have.</p>
       <div class="actions">
         <a class="btn" href="https://tessera.bitblocks.network">Explore Tessera</a>
         <a class="btn ghost" href="https://github.com/PR0M3TH3AN">Source on GitHub</a>
@@ -218,6 +229,9 @@
       <div style="height:10px"></div>
       <div><span class="g">$</span> tessera search "pdf ocr"</div>
       <div><span class="g">$</span> tessera inspect &lt;naddr&gt;<span class="c"> # trust report</span></div>
+      <div style="height:10px"></div>
+      <div><span class="c"># build a world for BitPortal, or port a game</span></div>
+      <div><span class="g">$</span> tessera install bitportal-kit</div>
     </div>
   </div>
 </section>
