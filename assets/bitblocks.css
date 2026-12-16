@@ -35,6 +35,7 @@
   --c-unlock: #f7931a;  /* BitUnlock — bitcoin   */
   --c-tessera: #e2478d; /* Tessera   — capability*/
   --c-portal: #1fbf7a;  /* BitPortal — spatial web, experimental */
+  --c-relay: #3f7be0;   /* BitRelay  — your records' home relay */
 
   --tile: 68px;
   --edge: min(7vw, 96px);
